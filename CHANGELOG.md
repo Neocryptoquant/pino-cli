@@ -44,4 +44,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Build-sbf compatible edition detection
 - Ready-to-deploy project structure
 
-[0.1.0]: https://github.com/yourusername/pino-cli/releases/tag/v0.1.0
+[0.1.0]: https://github.com/neocryptoquant/pino-cli/releases/tag/v0.1.0
